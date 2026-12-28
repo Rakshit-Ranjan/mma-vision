@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Generated outputs
+data/processed/*
+!data/processed/.gitkeep
+
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
